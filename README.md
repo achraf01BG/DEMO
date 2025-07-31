@@ -1,2 +1,4 @@
 #FIRST TITLE FOR MY PROJET
-lorem ipsu
+lorem ipsum
+
+# second commit
